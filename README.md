@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Giorgos 👋
 
-<!--
-**kourtellosg/kourtellosg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer and former CTO based in Cyprus, with over 12 years of experience building software, designing systems and leading engineering teams.
 
-Here are some ideas to get you started:
+I enjoy taking complex problems from initial design through to implementation and production. My background spans full-stack development, distributed systems, blockchain protocols and developer infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+- Backend services and APIs: TypeScript, Node.js, Go and Rust
+- Protocol engineering: Ethereum, Solidity and confidential computing
+- Web development: React and Next.js
+- Infrastructure: CI/CD, observability and production reliability
+
+## What I'm exploring
+
+I'm particularly interested in developer tooling, AI-assisted software engineering and building reliable systems without unnecessary complexity.
